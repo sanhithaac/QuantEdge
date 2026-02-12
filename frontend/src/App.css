@@ -1,0 +1,7 @@
+/* Cleared legacy Vite styles to allow full institutional layout */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}

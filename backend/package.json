@@ -1,0 +1,24 @@
+{
+  "name": "quantedge-backend",
+  "version": "1.0.0",
+  "description": "QuantEdge Node.js Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "yahoo-finance2": "^2.11.3",
+    "sqlite3": "^5.1.6",
+    "better-sqlite3": "^9.0.0",
+    "jsonwebtoken": "^9.0.1",
+    "bcryptjs": "^2.4.3",
+    "mathjs": "^11.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
